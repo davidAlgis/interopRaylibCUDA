@@ -16,8 +16,6 @@
 #define INTEROP_RAYLIB_CUDA_API
 #endif
 
-namespace interopRaylibCUDA
-{
-/** Returned by every call that succeeds; anything else is a failure. */
-constexpr int SUCCESS_INTEROP_CODE = 0;
-} // namespace interopRaylibCUDA
+#ifndef SUCCESS_INTEROP_CODE
+#define SUCCESS_INTEROP_CODE 0
+#endif

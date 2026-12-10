@@ -32,7 +32,7 @@ inline int check(cudaError_t status, const char *call, const char *file,
     {                                                                          \
         const int interopRet = ::interopRaylibCUDA::detail::check(             \
             (call), #call, __FILE__, __LINE__);                                \
-        if (interopRet != ::interopRaylibCUDA::SUCCESS_INTEROP_CODE)           \
+        if (interopRet != SUCCESS_INTEROP_CODE)           \
         {                                                                      \
             return interopRet;                                                 \
         }                                                                      \
@@ -47,7 +47,7 @@ inline int check(cudaError_t status, const char *call, const char *file,
     do                                                                         \
     {                                                                          \
         const int interopRet = (call);                                         \
-        if (interopRet != ::interopRaylibCUDA::SUCCESS_INTEROP_CODE)           \
+        if (interopRet != SUCCESS_INTEROP_CODE)           \
         {                                                                      \
             return interopRet;                                                 \
         }                                                                      \
